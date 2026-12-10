@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.pyright/
+
+# Runtime
+.cairn/
+
+# Editor
+.vscode/
