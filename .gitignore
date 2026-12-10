@@ -14,3 +14,6 @@ __pycache__/
 
 # Editor
 .vscode/
+
+# Local docs
+DEVELOPMENT_PLAN.md
